@@ -1,14 +1,14 @@
-# LeetCode 29 - Divide Two Integers
+// # LeetCode 29 - Divide Two Integers
 
-**Description:** Divide two integers without using multiplication, division, or modulo operators while handling integer overflow.
+// **Description:** Divide two integers without using multiplication, division, or modulo operators while handling integer overflow.
 
-**Approach:** Direct integer division with an overflow check.
+// **Approach:** Direct integer division with an overflow check.
 
-**Time Complexity:** O(1)
+// **Time Complexity:** O(1)
 
-**Space Complexity:** O(1)
+// **Space Complexity:** O(1)
 
-## Code
+// ## Code
 
   class Solution {
     public int divide(int dividend, int divisor) {
