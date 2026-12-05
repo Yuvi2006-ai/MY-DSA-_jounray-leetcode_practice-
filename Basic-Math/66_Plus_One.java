@@ -1,14 +1,14 @@
-# LeetCode 66 - Plus One
+// # LeetCode 66 - Plus One
 
-**Description:** Add one to a large integer represented as an array of digits and return the resulting array.
+// **Description:** Add one to a large integer represented as an array of digits and return the resulting array.
 
-**Approach:** Traverse the array from right to left, handling carry by resetting 9s to 0. If all digits are 9, create a new array with 1 at the beginning.
+// **Approach:** Traverse the array from right to left, handling carry by resetting 9s to 0. If all digits are 9, create a new array with 1 at the beginning.
 
-**Time Complexity:** O(n) – In the worst case, we traverse all n digits.
+// **Time Complexity:** O(n) – In the worst case, we traverse all n digits.
 
-**Space Complexity:** O(n) – In the worst case, a new array of size n+1 is created.
+// **Space Complexity:** O(n) – In the worst case, a new array of size n+1 is created.
 
-## Code
+// ## Code
 
   class Solution {
     public int[] plusOne(int[] digits) {
