@@ -1,14 +1,14 @@
-# LeetCode 50 - Pow(x, n)
+// # LeetCode 50 - Pow(x, n)
 
-**Description:** Calculate x raised to the power n (xⁿ), handling positive and negative exponents.
+// **Description:** Calculate x raised to the power n (xⁿ), handling positive and negative exponents.
 
-**Approach:** Use Java's built-in Math.pow() function.
+// **Approach:** Use Java's built-in Math.pow() function.
 
-**Time Complexity:** O(log n) – Java's Math.pow() uses an efficient power calculation algorithm in typical implementations.
+// **Time Complexity:** O(log n) – Java's Math.pow() uses an efficient power calculation algorithm in typical implementations.
 
-**Space Complexity:** O(1) – Uses constant extra space.
+// **Space Complexity:** O(1) – Uses constant extra space.
 
-## Code
+// ## Code
 
   class Solution {
     public double myPow(double x, int n) {
